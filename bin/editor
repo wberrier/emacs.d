@@ -14,8 +14,9 @@ if [ -n "$EMACS_FLATPAK" ]; then
 	}
 
 	if emacs_running; then
-		# TODO: this *almost* works...
+		# NOTE: if this error occurs:
 		# /app/bin/emacsclient: could not get terminal name
+		# Must do: "flatpak override --user --device=all org.gnu.emacs"
 		command="flatpak enter org.gnu.emacs /app/bin/emacsclient"
 	else
 		command="flatpak run --command=/app/bin/emacsclient org.gnu.emacs"

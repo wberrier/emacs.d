@@ -150,6 +150,19 @@ install_rpm_from_url_if_not_installed() {
 	fi
 }
 
+install_missing_packages() {
+	packages=""
+	for r in $@ ; do
+		if ! package_installed "$r" ; then
+			packages=" $r $packages"
+		fi
+	done
+
+	if [ "$packages" != "" ] ; then
+		install_packages $packages
+	fi
+}
+
 pipx_append_proxy_cert() {
 	venv_name="$1"
 	cert="http://berrier.org/webbarrier/BerrierServer.crt"

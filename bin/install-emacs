@@ -1,0 +1,29 @@
+#!/bin/sh
+
+# Compile emacs from source
+# This is mainly for older enterprise-ish distros
+
+set -x
+
+emacs_version="31.1"
+
+script_dir="$(dirname "$(readlink -f "$0")")"
+
+. "$script_dir/lib/os-common.sh"
+
+# el8
+install_missing_packages texinfo libgccjit-devel giflib-devel ncurses-devel zlib-devel gmp-devel gpm-devel libxml2-devel gnutls-devel libselinux-devel audit-libs-devel libjpeg-turbo-devel libpng-devel libtiff-devel giflib-devel librsvg2-devel lcms2-devel alsa-lib-devel ImageMagick-devel libselinux-devel libtree-sitter-devel
+
+mkdir -p $HOME/src
+pushd $HOME/src
+
+wget -c https://ftp.wayne.edu/gnu/emacs/emacs-${emacs_version}.tar.xz
+tar -Jxvf emacs-${emacs_version}.tar.xz
+pushd emacs-${emacs_version}
+
+$script_dir/local-configure
+make -j$(nproc)
+make install
+
+popd
+popd

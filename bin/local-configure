@@ -1,0 +1,5 @@
+#!/bin/sh
+
+. "$(dirname "$(readlink -f "$0")")/lib/os-common.sh"
+
+./configure --prefix=$HOME/install/$(get_dist)

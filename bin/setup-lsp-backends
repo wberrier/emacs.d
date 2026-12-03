@@ -6,7 +6,7 @@ source "$(dirname "$(readlink -f "$0")")/lib/version-common.sh"
 
 # Package list
 case $(get_dist) in
-Fedora*)
+Fedora* | RedHat*)
 	CPP_PACKAGES="clang-tools-extra"
 	PYTHON_PACKAGES="pipx"
 	GOLANG_PACKAGES="golang-bin"
@@ -101,7 +101,25 @@ lsp_rust() {
 	fi
 
 	pushd ~/wa/git
-	analyzer_branch="release"
+
+	case $(get_dist) in
+	RedHat*)
+		# worked: 2026-04-06
+		# worked: 2026-04-20
+		# worked: 2026-04-27
+		# didn't work: 2026-05-04
+		# didn't work: 2026-05-11
+		# didn't work: 2026-05-18
+		# didn't work: 2026-06-01
+		# didn't work: 2026-08-03
+		analyzer_branch="2026-04-27"
+		;;
+	*)
+		analyzer_branch="release"
+		;;
+	esac
+
+
 	clone_or_update_git_repo https://github.com/rust-analyzer/rust-analyzer.git "$analyzer_branch"
 
 	pushd rust-analyzer
