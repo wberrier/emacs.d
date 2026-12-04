@@ -1,3 +1,5 @@
+;;  -*- lexical-binding: nil; -*-
+
 ;;(use-package eldoc
 ;;  :ensure nil ;; built-in package
 ;;  :custom

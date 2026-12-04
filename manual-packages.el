@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; these are for packages that are not installable, and must be done manually
 
 ;; TODO: is there a more standard way to do manual packages?

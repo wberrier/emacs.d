@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 (use-package epa-file
   :ensure nil

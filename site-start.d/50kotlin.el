@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; Kotlin
 (use-package kotlin-mode)

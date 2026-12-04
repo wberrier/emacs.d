@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; Backup options
 (use-package files
   :ensure nil

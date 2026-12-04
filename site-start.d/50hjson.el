@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; left in here, but didn't end up using...
 (use-package hjson-mode

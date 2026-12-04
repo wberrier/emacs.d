@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; html-mode is from this package
 (use-package sgml-mode

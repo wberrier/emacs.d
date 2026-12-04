@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 (defun my-projectile-ripgrep-regexp ()
   (interactive)

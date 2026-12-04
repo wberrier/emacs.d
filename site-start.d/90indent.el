@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; 4 tabs instead of the 8 default
 ;; NOTE: this makes it global for all files
 (setq-default tab-width 4)

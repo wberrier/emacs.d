@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 (use-package ansible
   :init
   (add-hook 'yaml-mode-hook '(lambda () (ansible-mode 1)))

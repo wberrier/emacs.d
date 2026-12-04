@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 (use-package flyspell
   :ensure nil ;; built-in, don't download

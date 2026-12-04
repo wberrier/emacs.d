@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; Load various modes, with not much configuration
 
 ;; Protobuf syntax highlighting

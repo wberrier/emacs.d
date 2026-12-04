@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; edif Settings
 ;; character level diffs

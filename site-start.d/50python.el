@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; eldoc isn't playing nicely with my python setup... (as of Dec '18... ?)
 (defun disable-eldoc ()

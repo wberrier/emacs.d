@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 (use-package nxml-mode
   :ensure nil ;; built-in, don't try to install

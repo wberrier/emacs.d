@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; c# stuff
 (use-package csharp-mode)

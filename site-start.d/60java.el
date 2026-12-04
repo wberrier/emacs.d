@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; dap-java is included in dap-mode
 ;; doing this tries to download a dap-java package

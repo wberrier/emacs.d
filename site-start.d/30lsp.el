@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; Enable lsp-mode
 
 (use-package lsp-mode

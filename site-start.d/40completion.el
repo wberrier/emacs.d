@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 (use-package xref
   :ensure nil ;; don't install if it's missing, since it requires emacs 25.1

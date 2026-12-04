@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; LSP will initiate flycheck, but not all modes...
 (use-package flymake-mode

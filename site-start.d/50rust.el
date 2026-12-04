@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; rust-mode
 (use-package rust-mode

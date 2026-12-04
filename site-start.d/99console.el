@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; "unset" the background color, which messes up copying and pasting
 ;; out of emacs When running from the console
 ;; (unless window-system

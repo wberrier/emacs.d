@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; Create my personal style. (from the manual)
 ;; I think this actually works how I like it!!

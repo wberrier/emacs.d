@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; Smooth Scrolling
 ;; Note sure I'd like this, but can play with it...

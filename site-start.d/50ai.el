@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; agent-shell
 (use-package agent-shell
   :config

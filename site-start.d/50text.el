@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 (use-package text-mode
   :ensure nil ;; built-in, don't attempt to download

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; NOTE: tried a method of using forward-evil-symbol instead of forward-evil-word, but that's
 ;; not the same as vim, which I think is preferrable.

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; Other options
 
 ;; Compile options

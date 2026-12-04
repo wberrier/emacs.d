@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; Allow setting the directory of the package directory
 (setq package-user-dir (format "~/.emacs.d/elpa-%s" local-dist))
 

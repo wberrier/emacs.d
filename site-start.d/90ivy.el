@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; dependencies
 ;; NOTE: doesn't seem to require ":after"?

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; scala
 (use-package scala-mode)

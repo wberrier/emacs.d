@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 (use-package dap-mode
   :after lsp-mode

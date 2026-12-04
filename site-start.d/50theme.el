@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ; great built in color theme
 ;(load-theme 'wombat t)

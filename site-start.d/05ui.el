@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; hide menu bar (File, Edit, etc...) when in gui mode
 ;; NOTE: F10 in gui mode will show this menu

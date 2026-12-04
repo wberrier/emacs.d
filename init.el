@@ -1,3 +1,5 @@
+;; -*- lexical-binding: nil; -*-
+
 ;; Set a default variable for env variable
 ;; Do Here so that manual-packages can also use this if needs be
 

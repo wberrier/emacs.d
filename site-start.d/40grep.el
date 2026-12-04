@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 
 ;; Have tried grep, ag, ripgrep
 ;; I think I like ripgrep the best so far (written in rust!)
