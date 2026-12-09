@@ -3,6 +3,21 @@
 ;; Allow setting the directory of the package directory
 (setq package-user-dir (format "~/.emacs.d/elpa-%s" local-dist))
 
+;; Set proxy if environment variable is set
+(let ((http (getenv "http_proxy"))
+      (https (getenv "https_proxy"))
+      (no-proxy (getenv "no_proxy")))
+  (when (and http https)
+    (setq url-proxy-services
+          `(("http" . ,(replace-regexp-in-string "^https?://" "" http))
+            ("https" . ,(replace-regexp-in-string "^https?://" "" https))
+            ,@(when no-proxy
+                `(("no_proxy" . ,(mapconcat
+                                  (lambda (host)
+                                    (concat "^" (regexp-quote (string-trim host)) "$"))
+                                  (split-string no-proxy "," t)
+                                  "\\|"))))))))
+
 ;; Package initialization
 (require 'package)
 ;; TODO: stable version?
